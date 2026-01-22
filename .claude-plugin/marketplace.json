@@ -3,5 +3,16 @@
   "owner": {
     "name": "cupix"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "alg-get-sit-down",
+      "source": "./plugins/alg-get-sit-down",
+      "description": "Placeholder plugin for testing and demonstration. Provides a /sit-down skill for wellness reminders."
+    },
+    {
+      "name": "alg-git-helper",
+      "source": "./plugins/alg-git-helper",
+      "description": "Git workflow helper with skills for commits, branches, PRs, and sync. Supports conventional commits and branch naming conventions."
+    }
+  ]
 }
