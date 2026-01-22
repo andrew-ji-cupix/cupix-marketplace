@@ -13,6 +13,11 @@
       "name": "alg-git-helper",
       "source": "./plugins/alg-git-helper",
       "description": "Git workflow helper with skills for commits, branches, PRs, and sync. Supports conventional commits and branch naming conventions."
+    },
+    {
+      "name": "fe-figma-design",
+      "source": "./plugins/fe-figma-design",
+      "description": "Convert Figma designs to React/TypeScript code. Extracts design tokens, analyzes components, and generates production-ready code."
     }
   ]
 }
